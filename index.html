@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Catálogo de Productos - Modo Oscuro</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="dark">
+
+  <main class="container">
+    <h1>Catálogo de Productos</h1>
+
+    <!-- Sección: Agregar producto -->
+    <section class="card form-section">
+      <h2 class="section-title">Agregar Producto</h2>
+      <form id="productForm" class="product-form">
+        <!-- Fila 1: Nombre + Precio -->
+        <div class="form-row">
+          <label>
+            Nombre
+            <input type="text" id="name" required />
+          </label>
+          <label>
+           Precio
+           <input type="text" id="price" required />
+          </label>
+        </div>
+
+        <!-- Fila 2: Stock + Categoria + Botón -->
+        <div class="form-row">
+          <label>
+           Stock
+            <input type="text" id="stock" required />
+          </label>
+          <label>
+            Categoría
+            <input type="text" id="category" />
+          </label>
+          <button type="submit" class="btn-primary">Agregar</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Sección: Consultas y filtros -->
+    <section class="card controls">
+      <h2 class="section-title">Consultas simples</h2>
+      <div class="input-row">
+        <input type="text" id="searchInput" placeholder="Buscar por nombre..." />
+        <button id="btnSearch" class="btn-outline">Buscar</button>
+        <button id="btnShowAll" class="btn-outline">Mostrar todo</button>
+      </div>
+      <div class="input-row">
+        <input type="text" id="filterCategory" placeholder="Filtrar por categoría..." />
+        <button id="btnFilter" class="btn-outline">Filtrar</button>
+      </div>
+    </section>
+
+    <!-- Sección: Listado -->
+    <section class="card list-section">
+      <h2 class="section-title">Listado</h2>
+      <div class="table-wrapper">
+        <table id="productTable">
+          <thead>
+            <tr>
+              <th>ID</th><th>Nombre</th><th>Categoría</th><th>Precio</th><th>Stock</th><th>Valor</th><th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="aggregates">
+        <p id="totalStock">Stock total: 0</p>
+        <p id="totalValue">Valor total inventario: $0.00</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+/* ======================== VARIABLES ======================== */
+:root {
+  --primary: #5b71ff;
+  --primary-dark: #4052d9;
+  --radius: 10px;
+  --bg: #000;
+  --card-bg: #0b0b0d;
+  --text: #e6e6e6;
+  --table-head: #111113;
+  --border: #202026;
+}
+
+/* ======================== BODY ======================== */
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 30px;
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ======================== CONTAINER ======================== */
+.container {
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ======================== CARD ======================== */
+.card {
+  background: var(--card-bg);
+  padding: 25px;
+  border-radius: var(--radius);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+  transition: background .3s;
+}
+
+/* ======================== TITLES ======================== */
+h1, h2 { margin: 0 0 10px 0; color: var(--text); }
+.section-title { font-size: 18px; margin-bottom: 15px; }
+
+/* ======================== FORM ======================== */
+.product-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.form-row {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+}
+input {
+  margin-top: 5px;
+  padding: 10px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: #121215;
+  color: #f0f0f0;
+}
+
+/* ======================== BOTONES ======================== */
+button {
+  border: none;
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: .3s;
+}
+.btn-primary {
+  background: var(--primary);
+  color: white;
+}
+.btn-primary:hover { background: var(--primary-dark); }
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--primary);
+  color: var(--primary);
+}
+.btn-outline:hover {
+  background: var(--primary);
+  color: white;
+}
+
+/* ======================== TABLA ======================== */
+.table-wrapper { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+thead th {
+  padding: 10px;
+  background: var(--table-head);
+  border-bottom: 1px solid var(--border);
+  font-weight: 600;
+}
+tbody td {
+  padding: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+/* ======================== ELIMINAR BOTON ======================== */
+.btn-delete {
+  background: #ff3b3b;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+.btn-delete:hover { background: #d82e2e; }
+
+/* Centrar columna acciones */
+td:last-child, th:last-child { text-align: center; }
+
+/* ======================== AGREGADOS ======================== */
+.aggregates { margin-top: 15px; color: #999; }
+
+/* ======================== ROWS ======================== */
+.input-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
